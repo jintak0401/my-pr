@@ -1,0 +1,60 @@
+{
+  "pr": {
+    "myPRs": "My PRs",
+    "reviewRequested": "Review Requested",
+    "draft": "Draft",
+    "approved": "Approved",
+    "changesRequested": "Changes Requested",
+    "lineDiff": "Line Diff",
+    "approvals": "Approvals",
+    "createdAt": "Created",
+    "noPRs": "No pull requests found",
+    "loading": "Loading...",
+    "error": "Failed to load pull requests",
+    "refresh": "Refresh"
+  },
+  "filter": {
+    "sort": "Sort",
+    "sortBy": "Sort by",
+    "sortOrder": "Order",
+    "asc": "Ascending",
+    "desc": "Descending",
+    "hideDraft": "Hide Draft",
+    "createdAt": "Created Date",
+    "updatedAt": "Updated Date",
+    "lineDiff": "Line Changes"
+  },
+  "settings": {
+    "title": "Settings",
+    "token": "GitHub Token",
+    "tokenPlaceholder": "Enter your GitHub token",
+    "tokenHelp": "Supports both Classic and Fine-grained tokens",
+    "repoFilter": "Repository Filter (regex)",
+    "repoFilterPlaceholder": ".*",
+    "repoFilterHelp": "Filter repositories by regex pattern",
+    "excludeFiles": "Exclude Files",
+    "excludeFilesHelp": "Exclude specific file patterns from line diff calculation",
+    "addExcludeRule": "Add Rule",
+    "repoPattern": "Repository Pattern",
+    "filePatterns": "File Patterns (comma-separated)",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "viewMode": "View Mode",
+    "popup": "Popup",
+    "sidepanel": "Side Panel",
+    "language": "Language",
+    "save": "Save",
+    "cancel": "Cancel",
+    "saved": "Settings saved successfully",
+    "remove": "Remove"
+  },
+  "common": {
+    "close": "Close",
+    "open": "Open",
+    "search": "Search",
+    "noResults": "No results found"
+  }
+}
+

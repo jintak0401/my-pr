@@ -1,0 +1,60 @@
+{
+  "pr": {
+    "myPRs": "내 PR",
+    "reviewRequested": "리뷰 요청됨",
+    "draft": "초안",
+    "approved": "승인됨",
+    "changesRequested": "변경 요청됨",
+    "lineDiff": "변경 라인",
+    "approvals": "승인",
+    "createdAt": "생성일",
+    "noPRs": "풀 리퀘스트가 없습니다",
+    "loading": "로딩 중...",
+    "error": "풀 리퀘스트를 불러오지 못했습니다",
+    "refresh": "새로고침"
+  },
+  "filter": {
+    "sort": "정렬",
+    "sortBy": "정렬 기준",
+    "sortOrder": "정렬 순서",
+    "asc": "오름차순",
+    "desc": "내림차순",
+    "hideDraft": "초안 숨기기",
+    "createdAt": "생성일",
+    "updatedAt": "수정일",
+    "lineDiff": "변경 라인"
+  },
+  "settings": {
+    "title": "설정",
+    "token": "GitHub 토큰",
+    "tokenPlaceholder": "GitHub 토큰을 입력하세요",
+    "tokenHelp": "Classic 토큰과 Fine-grained 토큰 모두 지원합니다",
+    "repoFilter": "레포지토리 필터 (정규식)",
+    "repoFilterPlaceholder": ".*",
+    "repoFilterHelp": "정규식 패턴으로 레포지토리를 필터링합니다",
+    "excludeFiles": "파일 제외",
+    "excludeFilesHelp": "변경 라인 계산에서 특정 파일 패턴을 제외합니다",
+    "addExcludeRule": "규칙 추가",
+    "repoPattern": "레포지토리 패턴",
+    "filePatterns": "파일 패턴 (쉼표로 구분)",
+    "theme": "테마",
+    "light": "라이트",
+    "dark": "다크",
+    "system": "시스템",
+    "viewMode": "보기 모드",
+    "popup": "팝업",
+    "sidepanel": "사이드 패널",
+    "language": "언어",
+    "save": "저장",
+    "cancel": "취소",
+    "saved": "설정이 저장되었습니다",
+    "remove": "제거"
+  },
+  "common": {
+    "close": "닫기",
+    "open": "열기",
+    "search": "검색",
+    "noResults": "결과가 없습니다"
+  }
+}
+
