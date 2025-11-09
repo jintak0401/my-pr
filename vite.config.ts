@@ -19,6 +19,10 @@ export default defineConfig({
     crx({ manifest }),
     zip({ outDir: 'release', outFileName: `${name}-${version}.zip` }),
   ],
+  build: {
+    sourcemap: true, // Source map 활성화
+    minify: false, // 디버깅을 위해 minify 비활성화 (선택사항)
+  },
   server: {
     cors: {
       origin: [/chrome-extension:\/\//],
